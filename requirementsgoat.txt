@@ -8,4 +8,4 @@ requests==2.32.3
 python-dotenv==1.0.0
 uvicorn[standard]==0.32.0
 pandas==2.2.0
-python-multipart==0.0.12
+python-multipart==0.0.31
